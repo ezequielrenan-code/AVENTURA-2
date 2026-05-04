@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(87, 148, 87);
+    color: whitesmoke;
+    font-family: "Smooch Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+
+button{
+    background-color: rgb(109, 138, 109);
+    color: whitesmoke
+    font-family "Smooch Sans", sans-serif;
+}
